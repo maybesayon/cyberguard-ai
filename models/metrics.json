@@ -1,0 +1,56 @@
+{
+  "rf": {
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "tf": {
+    "accuracy": 0.98,
+    "f1": 0.9795971410006498,
+    "precision": 0.9804878048780488,
+    "recall": 0.98,
+    "roc_auc": 1.0
+  },
+  "improvement_pct": -2.0,
+  "feature_names": [
+    "failed_logins_last_hour",
+    "unique_src_ips_last_hour",
+    "bytes_transferred",
+    "hour",
+    "is_night",
+    "is_weekend",
+    "is_external_ip",
+    "event_login",
+    "event_file_access",
+    "event_privilege_escalation",
+    "event_data_export",
+    "event_config_change",
+    "status_failed"
+  ],
+  "rf_feature_importances": [
+    0.2691736367857207,
+    0.23582790933904285,
+    0.0017237863037001789,
+    0.08447719813254223,
+    0.03448707191722331,
+    0.0,
+    0.32846969692826744,
+    0.003136561089249642,
+    0.0009898846152008155,
+    0.004249499534859337,
+    0.0018926019450025801,
+    0.0003661175472830374,
+    0.03520603586190779
+  ],
+  "confusion_matrix": [
+    [
+      160,
+      0
+    ],
+    [
+      4,
+      36
+    ]
+  ]
+}
